@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "p8client",
+  "version": "${version}",
+  "name": "P8 Client",
+  "description": "Modular client for Minecraft 1.21.11.",
+  "authors": ["VXNQR"],
+  "license": "All-Rights-Reserved",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.p8.client.P8Client"]
+  },
+  "mixins": ["p8client.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
